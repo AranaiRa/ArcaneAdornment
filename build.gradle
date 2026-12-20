@@ -145,14 +145,15 @@ dependencies {
     implementation fg.deobf("curse.maven:jei-238222:7270446")
     implementation fg.deobf("curse.maven:better-advancements-272515:5454907")
     implementation fg.deobf("curse.maven:the-one-probe-245211:4629624")
-    implementation fg.deobf("curse.maven:geckolib-388172:5460312")
-    implementation fg.deobf("curse.maven:curios-309927:5066845")
-    implementation fg.deobf("curse.maven:mana-and-artifice-406360:6847805")
+    implementation fg.deobf("curse.maven:geckolib-388172:9842853")
+    implementation fg.deobf("curse.maven:curios-309927:6418456")
+    implementation fg.deobf("curse.maven:terrablender-563928:6290448")
+    implementation fg.deobf("curse.maven:mana-and-artifice-406360:10446446")
     implementation fg.deobf("curse.maven:placebo-283644:6274231")
     implementation fg.deobf("curse.maven:apothic-attributes-898963:5634071")
-    implementation fg.deobf("curse.maven:mana-and-artifice-attributes-1103641:7853220")
+    implementation fg.deobf("curse.maven:mana-and-artifice-attributes-1103641:10456005")
 
-    implementation fg.deobf("magichem:magichem:0.5.2-pre35")
+    implementation fg.deobf("magichem:magichem:0.5.3-pre11")
 
     // Example mod dependency with JEI - using fg.deobf() ensures the dependency is remapped to your development mappings
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
