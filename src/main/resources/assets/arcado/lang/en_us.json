@@ -394,5 +394,7 @@
   "item.arcado.amulet_zircon_2_electrum": "Pristine Amulet of the Monk",
   "item.arcado.amulet_zircon_3_electrum": "Noble Amulet of the Monk",
   "item.arcado.amulet_zircon_4_electrum": "Opulent Amulet of the Monk",
-  "item.arcado.amulet_zircon_5_electrum": "Magnificent Amulet of the Monk"
+  "item.arcado.amulet_zircon_5_electrum": "Magnificent Amulet of the Monk",
+
+  "curios.identifier.adornment": "Adornment"
 }

@@ -1,0 +1,7 @@
+{
+  "size": 1,
+  "operation": "SET",
+  "order": 2499,
+  "icon": "arcado:slot/empty_adornment_slot",
+  "render_toggle": true
+}
